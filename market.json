@@ -1,18 +1,14 @@
 {
-  "generated_at": "2026-11-28T22:25:47.099Z",
+  "generated_at": "2026-11-29T22:35:43.960Z",
   "stocks": [],
   "crypto": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
-      "price": 59288,
-      "change_24h_pct": -0.61736,
-      "change_7d_pct": -1.8137,
+      "price": 59433,
+      "change_24h_pct": 0.07573,
+      "change_7d_pct": -2.3136,
       "sparkline_7d": [
-        60372.709547153805,
-        59259.28726744821,
-        61080.05210972905,
-        60817.55127334065,
         60855.599210128195,
         61215.86810744985,
         61368.08847888858,
@@ -36,20 +32,20 @@
         59754.15154051701,
         59974.729181287265,
         59543.27788920165,
-        59454.475749037236
+        59454.475749037236,
+        59298.56964696464,
+        59255.713573546826,
+        58595.94179871676,
+        59951.43298410464
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
-      "price": 1642.88,
-      "change_24h_pct": -0.78661,
-      "change_7d_pct": -2.4517,
+      "price": 1639.69,
+      "change_24h_pct": -0.44216,
+      "change_7d_pct": -4.5352,
       "sparkline_7d": [
-        1685.6381683627922,
-        1658.4764176491299,
-        1715.93792330575,
-        1716.4539695788997,
         1717.80135268498,
         1730.5943735937167,
         1721.311236351234,
@@ -73,25 +69,29 @@
         1662.5762176709773,
         1664.4612859387678,
         1651.69056492239,
-        1649.5282816165732
+        1649.5282816165732,
+        1643.9561838770328,
+        1642.4034673368817,
+        1620.402790145216,
+        1659.2105517394814
       ]
     }
   ],
   "news": [
     {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "points": 863
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "points": 258
     },
     {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "points": 527
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "points": 139
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "points": 235
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "points": 77
     }
   ]
 }
