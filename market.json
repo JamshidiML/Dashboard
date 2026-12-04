@@ -1,19 +1,14 @@
 {
-  "generated_at": "2026-12-03T17:57:47.169Z",
+  "generated_at": "2026-12-04T23:03:34.893Z",
   "stocks": [],
   "crypto": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
-      "price": 53014,
-      "change_24h_pct": -10.94575,
-      "change_7d_pct": -10.6984,
+      "price": 45911,
+      "change_24h_pct": -14.11434,
+      "change_7d_pct": -23.1241,
       "sparkline_7d": [
-        60467.878876279734,
-        60478.23024809084,
-        61351.32535515921,
-        61598.091342389,
-        59942.22702102913,
         59705.96336760673,
         59943.5068963813,
         59203.90054657567,
@@ -36,21 +31,21 @@
         59691.01058897776,
         59125.42562925933,
         58639.843327948074,
-        52826.520057823975
+        52826.520057823975,
+        54032.67613044246,
+        53662.05244097345,
+        51605.69355916785,
+        51187.205025197705,
+        50687.3197393676
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
-      "price": 1604.4,
-      "change_24h_pct": -3.81255,
-      "change_7d_pct": -4.4851,
+      "price": 1403.95,
+      "change_24h_pct": -13.7028,
+      "change_7d_pct": -15.7467,
       "sparkline_7d": [
-        1690.369806962435,
-        1691.5469576921425,
-        1730.241592781102,
-        1728.156246640201,
-        1669.4883123823001,
         1655.6334658377841,
         1661.6464143608316,
         1645.3994508351796,
@@ -73,20 +68,30 @@
         1671.1725040753263,
         1655.6344188925204,
         1645.915359581844,
-        1519.3986952852922
+        1519.3986952852922,
+        1614.30210253573,
+        1631.3626471235784,
+        1573.1075761138095,
+        1567.1985658943345,
+        1555.4869086790095
       ]
     }
   ],
   "news": [
     {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "points": 964
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "points": 664
     },
     {
-      "title": "Anatomy of an AI Kill Chain",
-      "url": "https://ai-killchain.airwars.org",
-      "points": 470
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "points": 547
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "points": 433
     }
   ]
 }
