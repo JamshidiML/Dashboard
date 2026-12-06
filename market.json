@@ -1,18 +1,14 @@
 {
-  "generated_at": "2026-12-05T22:38:58.734Z",
+  "generated_at": "2026-12-06T22:42:22.270Z",
   "stocks": [],
   "crypto": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
-      "price": 43394,
-      "change_24h_pct": -9.27619,
-      "change_7d_pct": -26.4561,
+      "price": 45726,
+      "change_24h_pct": 5.26661,
+      "change_7d_pct": -22.7506,
       "sparkline_7d": [
-        59298.56964696464,
-        59255.713573546826,
-        58595.94179871676,
-        59951.43298410464,
         59464.77459933666,
         60400.25877487779,
         59224.015228998,
@@ -36,20 +32,20 @@
         48011.2678399819,
         44089.95311513829,
         44333.700065386256,
-        42218.46842962091
+        42218.46842962091,
+        43612.39652090186,
+        44121.40617594242,
+        44568.96592630187,
+        46396.76840213511
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
-      "price": 1333.02,
-      "change_24h_pct": -10.82061,
-      "change_7d_pct": -18.7762,
+      "price": 1426.03,
+      "change_24h_pct": 6.86387,
+      "change_7d_pct": -13.4722,
       "sparkline_7d": [
-        1643.9561838770328,
-        1642.4034673368817,
-        1620.402790145216,
-        1659.2105517394814,
         1641.7407330439294,
         1674.2965079235814,
         1648.1542312086406,
@@ -73,25 +69,29 @@
         1500.3729158496444,
         1388.2436287775745,
         1390.5367030808318,
-        1286.4992415913498
+        1286.4992415913498,
+        1337.894657680374,
+        1391.3077359062434,
+        1406.7743795086428,
+        1435.2647301116444
       ]
     }
   ],
   "news": [
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "points": 722
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "points": 561
     },
     {
-      "title": "Anthropic is not living up to its ideals",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "points": 172
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "points": 241
     },
     {
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "points": 104
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "points": 74
     }
   ]
 }
