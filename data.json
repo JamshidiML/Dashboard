@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:18:05.217Z",
+  "generated_at": "2026-12-14T06:13:45.799Z",
   "generated_by": "github-action",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "doc_loc": 0,
       "has_tests": null,
       "has_ci": null,
-      "commit_count": 45,
+      "commit_count": 46,
       "first_commit": null,
-      "last_commit": "2026-12-12T08:06:23Z",
+      "last_commit": "2026-12-13T06:18:07Z",
       "last_commit_message": "chore: refresh dashboard data",
       "update_line1": "No description set.",
       "update_line2": "Last: chore: refresh dashboard data",
@@ -29,7 +29,7 @@
         6,
         5,
         6,
-        0
+        1
       ]
     },
     {
@@ -91,6 +91,23 @@
         0,
         0
       ]
+    },
+    {
+      "name": "smartcoat-intelligence",
+      "description": null,
+      "status": "dormant",
+      "primary_language": "Python",
+      "code_loc": 3257,
+      "doc_loc": 0,
+      "has_tests": null,
+      "has_ci": null,
+      "commit_count": null,
+      "first_commit": null,
+      "last_commit": "2026-08-20T23:47:08Z",
+      "last_commit_message": "Merge PR #3: Release 1.7 — Project Reset and Engineering Baseline",
+      "update_line1": "No description set.",
+      "update_line2": "Last: Merge PR #3: Release 1.7 — Project Reset and Engineering Baseline",
+      "weekly_commits": []
     }
   ]
 }

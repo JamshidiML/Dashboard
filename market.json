@@ -1,18 +1,14 @@
 {
-  "generated_at": "2026-12-13T06:18:06.072Z",
+  "generated_at": "2026-12-14T06:13:47.006Z",
   "stocks": [],
   "crypto": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
-      "price": 48553,
-      "change_24h_pct": 2.09686,
-      "change_7d_pct": 10.0249,
+      "price": 47542,
+      "change_24h_pct": -1.85353,
+      "change_7d_pct": -0.1667,
       "sparkline_7d": [
-        43920.207936300874,
-        44974.03736253747,
-        46393.576313152626,
-        46403.45911215113,
         47805.57164583379,
         47575.603624207186,
         47314.69139924642,
@@ -36,20 +32,20 @@
         47453.699011208264,
         47653.90969572325,
         47884.39849556056,
-        47613.85492753436
+        47613.85492753436,
+        48424.54159753876,
+        47666.67448137591,
+        47960.283109404656,
+        47577.08209871103
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
-      "price": 1490.82,
-      "change_24h_pct": 2.05801,
-      "change_7d_pct": 6.9455,
+      "price": 1485.43,
+      "change_24h_pct": -0.15357,
+      "change_7d_pct": -0.176,
       "sparkline_7d": [
-        1387.0001028348045,
-        1404.5857843745869,
-        1438.9466494454125,
-        1431.2826486371766,
         1484.8786346461675,
         1478.7609293559212,
         1450.7495316584607,
@@ -73,15 +69,29 @@
         1457.7953894500379,
         1463.5880416409868,
         1463.301401595522,
-        1458.0203808541846
+        1458.0203808541846,
+        1487.5552637435212,
+        1474.1147579198912,
+        1477.4297965580586,
+        1469.0898707077001
       ]
     }
   ],
   "news": [
     {
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "points": 297
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "points": 524
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "points": 398
+    },
+    {
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "points": 309
     }
   ]
 }
