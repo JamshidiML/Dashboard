@@ -1,18 +1,14 @@
 {
-  "generated_at": "2026-12-22T21:18:34.817Z",
+  "generated_at": "2026-12-23T21:09:36.754Z",
   "stocks": [],
   "crypto": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
-      "price": 47370,
-      "change_24h_pct": 5.51589,
-      "change_7d_pct": 3.2467,
+      "price": 46996,
+      "change_24h_pct": -0.5786,
+      "change_7d_pct": 7.6793,
       "sparkline_7d": [
-        45387.01224553222,
-        44798.912151779674,
-        44218.957076776016,
-        43398.638548105715,
         43786.13737876997,
         44716.872851577085,
         44864.123521704794,
@@ -36,20 +32,20 @@
         44670.508943712004,
         45426.014599936934,
         45491.28342633096,
-        45435.962331278926
+        45435.962331278926,
+        46948.68748565085,
+        47370.53370911489,
+        47240.319250317094,
+        46533.807068838396
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
-      "price": 1528.98,
-      "change_24h_pct": 3.61588,
-      "change_7d_pct": 8.0491,
+      "price": 1518.74,
+      "change_24h_pct": -0.66652,
+      "change_7d_pct": 12.614,
       "sparkline_7d": [
-        1402.8935345715033,
-        1397.035824371823,
-        1377.9560623986933,
-        1337.6985918977018,
         1353.1177463460317,
         1390.260325398705,
         1401.6920011571374,
@@ -73,25 +69,29 @@
         1469.7286053090422,
         1502.0592933786945,
         1474.0759373759818,
-        1472.6367422428161
+        1472.6367422428161,
+        1521.8365906320219,
+        1526.451816960604,
+        1519.6301972426118,
+        1493.628538876266
       ]
     }
   ],
   "news": [
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "points": 1627
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "points": 276
     },
     {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "points": 1153
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "points": 206
     },
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "points": 1012
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "url": "https://gpumart.com/listings",
+      "points": 49
     }
   ]
 }
