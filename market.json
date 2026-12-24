@@ -1,18 +1,14 @@
 {
-  "generated_at": "2026-12-23T21:09:36.754Z",
+  "generated_at": "2026-12-24T21:10:56.870Z",
   "stocks": [],
   "crypto": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
-      "price": 46996,
-      "change_24h_pct": -0.5786,
-      "change_7d_pct": 7.6793,
+      "price": 48454,
+      "change_24h_pct": 3.12655,
+      "change_7d_pct": 5.9162,
       "sparkline_7d": [
-        43786.13737876997,
-        44716.872851577085,
-        44864.123521704794,
-        45974.61401741626,
         46067.943770865764,
         44485.68935356001,
         44666.5897522715,
@@ -36,20 +32,20 @@
         46948.68748565085,
         47370.53370911489,
         47240.319250317094,
-        46533.807068838396
+        46533.807068838396,
+        47125.891179386796,
+        47121.0522638343,
+        48044.726704873705,
+        48996.921562052514
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
-      "price": 1518.74,
-      "change_24h_pct": -0.66652,
-      "change_7d_pct": 12.614,
+      "price": 1543.35,
+      "change_24h_pct": 1.72522,
+      "change_7d_pct": 3.92,
       "sparkline_7d": [
-        1353.1177463460317,
-        1390.260325398705,
-        1401.6920011571374,
-        1481.1960810964224,
         1489.1608216815796,
         1420.6020153710795,
         1432.0933468858989,
@@ -73,25 +69,29 @@
         1521.8365906320219,
         1526.451816960604,
         1519.6301972426118,
-        1493.628538876266
+        1493.628538876266,
+        1520.9225982492171,
+        1532.9399571270117,
+        1566.0404736326093,
+        1573.958989278643
       ]
     }
   ],
   "news": [
     {
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "points": 276
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "points": 969
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "points": 206
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "points": 518
     },
     {
-      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "url": "https://gpumart.com/listings",
-      "points": 49
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "points": 100
     }
   ]
 }
