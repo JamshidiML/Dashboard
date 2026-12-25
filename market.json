@@ -1,18 +1,14 @@
 {
-  "generated_at": "2026-12-24T21:10:56.870Z",
+  "generated_at": "2026-12-25T21:12:00.764Z",
   "stocks": [],
   "crypto": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
-      "price": 48454,
-      "change_24h_pct": 3.12655,
-      "change_7d_pct": 5.9162,
+      "price": 49445,
+      "change_24h_pct": 2.03034,
+      "change_7d_pct": 7.9228,
       "sparkline_7d": [
-        46067.943770865764,
-        44485.68935356001,
-        44666.5897522715,
-        44756.76430527455,
         45616.11732300587,
         46735.253240913706,
         47002.70999012066,
@@ -36,20 +32,20 @@
         47125.891179386796,
         47121.0522638343,
         48044.726704873705,
-        48996.921562052514
+        48996.921562052514,
+        48554.16241366244,
+        49348.904998110105,
+        50045.657354282965,
+        49470.09686435057
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
-      "price": 1543.35,
-      "change_24h_pct": 1.72522,
-      "change_7d_pct": 3.92,
+      "price": 1574.59,
+      "change_24h_pct": 1.98228,
+      "change_7d_pct": 4.9939,
       "sparkline_7d": [
-        1489.1608216815796,
-        1420.6020153710795,
-        1432.0933468858989,
-        1462.2092967146261,
         1496.2068683878674,
         1554.5909424620208,
         1567.4829401987624,
@@ -73,25 +69,29 @@
         1520.9225982492171,
         1532.9399571270117,
         1566.0404736326093,
-        1573.958989278643
+        1573.958989278643,
+        1544.799530452646,
+        1562.7764185893193,
+        1593.0281400356544,
+        1576.066894271852
       ]
     }
   ],
   "news": [
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "points": 969
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "points": 205
     },
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "points": 518
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "points": 69
     },
     {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "points": 100
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "points": 20
     }
   ]
 }
