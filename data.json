@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:33:22.275Z",
+  "generated_at": "2026-12-29T22:04:54.491Z",
   "generated_by": "github-action",
   "repos": [
     {
@@ -11,26 +11,13 @@
       "doc_loc": 0,
       "has_tests": null,
       "has_ci": null,
-      "commit_count": 60,
+      "commit_count": null,
       "first_commit": null,
-      "last_commit": "2026-12-27T20:29:11Z",
+      "last_commit": "2026-12-29T00:33:24Z",
       "last_commit_message": "chore: refresh dashboard data",
       "update_line1": "No description set.",
       "update_line2": "Last: chore: refresh dashboard data",
-      "weekly_commits": [
-        0,
-        4,
-        5,
-        6,
-        7,
-        6,
-        6,
-        5,
-        6,
-        7,
-        7,
-        1
-      ]
+      "weekly_commits": []
     },
     {
       "name": "echo-sentiment",
